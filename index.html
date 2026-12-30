@@ -4,9 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f8f6">
-<title>Surajit Sadhukhan | Senior Full Stack Engineer &amp; Technical Lead</title>
+<title>Surajit Sadhukhan | Senior Full Stack Engineer (React, Node.js, GenAI)</title>
+<meta name="description" content="Senior Full Stack Engineer &amp; Technical Lead, 10+ years: React, Node.js, TypeScript, AWS and GenAI/RAG. Remote (India) or Bengaluru hybrid.">
+<meta name="author" content="Surajit Sadhukhan">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="profile">
 <meta property="og:image" content="assets/surajit.jpg">
-<meta name="description" content="Surajit Sadhukhan is a Senior Full Stack Engineer and Technical Lead with 10+ years building React, Node.js, TypeScript, AWS and GenAI products.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Surajit Sadhukhan",
+  "jobTitle": "Senior Full Stack Engineer and Technical Lead",
+  "email": "mailto:surajit.sadhukhan@outlook.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"},
+  "knowsAbout": ["React.js", "Node.js", "TypeScript", "NestJS", "AWS", "Microfrontends", "Retrieval-Augmented Generation", "LangChain", "LangGraph"],
+  "sameAs": ["https://www.linkedin.com/in/surajitsadhukhan", "https://github.com/surajitdeveloper"]
+}
+</script>
 <meta property="og:title" content="Surajit Sadhukhan | Senior Full Stack Engineer">
 <meta property="og:description" content="10+ years building and modernizing products with React, Node.js, TypeScript, AWS and applied GenAI.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -20,6 +36,7 @@
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
+    <a href="#rag">RAG</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -44,6 +61,8 @@
       <li><b>5</b><span>engineers led</span></li>
       <li><b>20%</b><span>faster processing</span></li>
       <li><b>15%</b><span>fewer errors</span></li>
+      <li><b>100%</b><span>on-time sprints at CGI</span></li>
+      <li><b>7</b><span>GitHub projects featured</span></li>
     </ul>
   </section>
 
@@ -181,10 +200,11 @@
       <article class="card project-card">
         <div class="project-top"><span class="tag">GenAI · RAG</span><a class="project-link" href="https://github.com/surajitdeveloper/langchain-chat-bot" target="_blank" rel="noopener noreferrer" aria-label="View LangChain Node.js Chatbot on GitHub">Source ↗</a></div>
         <h3>Document-aware AI Chatbot</h3>
-        <p>A browser-based chat experience for asking questions about uploaded documents. The service creates embeddings, stores documents in MongoDB and retrieves relevant context to ground answers.</p>
+        <p>A browser-based chat experience for asking questions about uploaded documents, using embeddings and retrieval-augmented generation.</p>
         <ul class="project-points">
-          <li>Exposes separate upload, document-listing and chat API endpoints.</li>
+          <li>Exposes 3 separate API endpoints: upload, document listing and chat.</li>
           <li>Tries Gemini for chat and embeddings first, with an OpenAI fallback when configured.</li>
+          <li>Stores documents in MongoDB and retrieves relevant context to ground each answer.</li>
         </ul>
         <p class="chips"><i>Node.js</i><i>LangChain</i><i>MongoDB</i><i>Gemini</i><i>OpenAI</i><i>RAG</i></p>
       </article>
@@ -195,6 +215,7 @@
         <ul class="project-points">
           <li>Uses Vite module federation, React lazy loading and a Suspense boundary.</li>
           <li>Shares Redux Toolkit dependencies and passes host-managed state into the remote widget.</li>
+          <li>Keeps the 2 applications, host and remote, independently built.</li>
         </ul>
         <p class="chips"><i>React</i><i>Vite</i><i>Module Federation</i><i>Redux Toolkit</i></p>
       </article>
@@ -209,56 +230,54 @@
         </ul>
         <p class="chips"><i>React</i><i>Material UI</i><i>Context API</i><i>Recharts</i><i>Jest</i></p>
       </article>
+      <article class="card project-card">
+        <div class="project-top"><span class="tag">GenAI · Conversational platform</span><a class="project-link" href="https://github.com/surajitdeveloper/genai-conversational-platform" target="_blank" rel="noopener noreferrer" aria-label="View GenAI Conversational Platform on GitHub">Source ↗</a></div>
+        <h3>GenAI Conversational Platform</h3>
+        <p>An OpenAI/Gemini RAG assistant for ticketing and scheduling. It combines document retrieval, context-aware chat and workflow automation for enterprise support scenarios.</p>
+        <ul class="project-points">
+          <li>Combines LangChain/LangGraph orchestration with custom Node.js APIs and a React UI.</li>
+          <li>Supports multi-source document ingestion, semantic search and secure user authentication.</li>
+          <li>Automates ticket creation, scheduling and knowledge-base Q&amp;A with LLMs.</li>
+        </ul>
+        <p class="chips"><i>Node.js</i><i>React</i><i>LangChain</i><i>LangGraph</i><i>OpenAI</i><i>Gemini</i><i>RAG</i></p>
+      </article>
+      <article class="card project-card">
+        <div class="project-top"><span class="tag">GenAI · WhatsApp chatbot</span><a class="project-link" href="https://github.com/surajitdeveloper/whatsapp-genai-chatbot" target="_blank" rel="noopener noreferrer" aria-label="View WhatsApp GenAI Chatbot on GitHub">Source ↗</a></div>
+        <h3>WhatsApp GenAI Chatbot</h3>
+        <p>An event-driven Node.js service that connects ChatGPT and Gemini APIs to WhatsApp, enabling document lookup, scheduling and workflow triggers directly from chat.</p>
+        <ul class="project-points">
+          <li>Implements secure webhook handling, user context management and multi-turn dialogue.</li>
+          <li>Integrates with the WhatsApp Business API, OpenAI, Gemini and enterprise backend systems.</li>
+          <li>Automates support, notifications and document retrieval for business users.</li>
+        </ul>
+        <p class="chips"><i>Node.js</i><i>WhatsApp API</i><i>OpenAI</i><i>Gemini</i><i>Event-driven</i></p>
+      </article>
     </div>
-    <article class="card project-card">
-      <div class="project-top"><span class="tag">GenAI · Conversational Platform</span><a class="project-link" href="https://github.com/surajitdeveloper/genai-conversational-platform" target="_blank" rel="noopener noreferrer" aria-label="View GenAI Conversational Platform on GitHub">Source ↗</a></div>
-      <h3>GenAI Conversational Platform</h3>
-      <p>Built an OpenAI/Gemini-powered RAG assistant for automated ticketing and scheduling. Integrates document retrieval, context-aware chat, and workflow automation for enterprise support scenarios.</p>
-      <ul class="project-points">
-        <li>Combines LangChain/LangGraph orchestration with custom Node.js APIs and React UI.</li>
-        <li>Supports multi-source document ingestion, semantic search, and secure user authentication.</li>
-        <li>Automates ticket creation, scheduling, and knowledge base Q&A with LLMs.</li>
-      </ul>
-      <p class="chips"><i>Node.js</i><i>React</i><i>LangChain</i><i>LangGraph</i><i>OpenAI</i><i>Gemini</i><i>RAG</i></p>
-    </article>
-    <article class="card project-card">
-      <div class="project-top"><span class="tag">GenAI · WhatsApp Chatbot</span><a class="project-link" href="https://github.com/surajitdeveloper/whatsapp-genai-chatbot" target="_blank" rel="noopener noreferrer" aria-label="View WhatsApp GenAI Chatbot on GitHub">Source ↗</a></div>
-      <h3>WhatsApp GenAI Chatbot</h3>
-      <p>Event-driven Node.js service integrating ChatGPT and Gemini APIs over WhatsApp for real-time conversational automation. Enables document lookup, scheduling, and workflow triggers directly from chat.</p>
-      <ul class="project-points">
-        <li>Implements secure webhook handling, user context management, and multi-turn dialogue.</li>
-        <li>Integrates with WhatsApp Business API, OpenAI, Gemini, and enterprise backend systems.</li>
-        <li>Automates support, notifications, and document retrieval for business users.</li>
-      </ul>
-      <p class="chips"><i>Node.js</i><i>WhatsApp API</i><i>OpenAI</i><i>Gemini</i><i>Event-driven</i></p>
-    </article>
-    <article class="card project-card">
-      <div class="project-top"><span class="tag">GenAI · Conversational Platform</span><a class="project-link" href="https://github.com/surajitdeveloper/genai-conversational-platform" target="_blank" rel="noopener noreferrer" aria-label="View GenAI Conversational Platform on GitHub">Source ↗</a></div>
-      <h3>GenAI Conversational Platform</h3>
-      <p>Built an OpenAI/Gemini RAG assistant for automated ticketing and scheduling. Integrates document retrieval, context-aware chat, and workflow automation for enterprise support scenarios.</p>
-      <ul class="project-points">
-        <li>Combines LangChain/LangGraph orchestration with custom Node.js APIs and React UI.</li>
-        <li>Supports multi-source document ingestion, semantic search, and secure user authentication.</li>
-        <li>Automates ticket creation, scheduling, and knowledge base Q&A with LLMs.</li>
-      </ul>
-      <p class="chips"><i>Node.js</i><i>React</i><i>LangChain</i><i>LangGraph</i><i>OpenAI</i><i>Gemini</i><i>RAG</i></p>
-    </article>
-    <article class="card project-card">
-      <div class="project-top"><span class="tag">GenAI · WhatsApp Chatbot</span><a class="project-link" href="https://github.com/surajitdeveloper/whatsapp-genai-chatbot" target="_blank" rel="noopener noreferrer" aria-label="View WhatsApp GenAI Chatbot on GitHub">Source ↗</a></div>
-      <h3>WhatsApp GenAI Chatbot</h3>
-      <p>Event-driven Node.js service integrating ChatGPT and Gemini APIs over WhatsApp for real-time conversational automation. Enables document lookup, scheduling, and workflow triggers directly from chat.</p>
-      <ul class="project-points">
-        <li>Implements secure webhook handling, user context management, and multi-turn dialogue.</li>
-        <li>Integrates with WhatsApp Business API, OpenAI, Gemini, and enterprise backend systems.</li>
-        <li>Automates support, notifications, and document retrieval for business users.</li>
-      </ul>
-      <p class="chips"><i>Node.js</i><i>WhatsApp API</i><i>OpenAI</i><i>Gemini</i><i>Event-driven</i></p>
-    </article>
     <p class="note">Explore more experiments and repositories on <a href="https://github.com/surajitdeveloper" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
   </section>
 
+  <section id="rag">
+    <h2><small>05</small> RAG for Enterprise</h2>
+    <p class="section-intro">Retrieval-Augmented Generation (RAG) finds the relevant passages in an organisation’s own documents and gives them to a large language model (LLM) with the question, so the answer is based on that content rather than on the model’s training data alone.</p>
+    <h3>How a RAG pipeline works</h3>
+    <div class="cards two">
+      <article class="card"><span class="tag">Step 1</span><h4>Ingest</h4><p>Split documents into passages, create an embedding for each and store them in a searchable index.</p></article>
+      <article class="card"><span class="tag">Step 2</span><h4>Retrieve</h4><p>Embed the user’s question and fetch the closest matching passages the user is allowed to see.</p></article>
+      <article class="card"><span class="tag">Step 3</span><h4>Augment</h4><p>Add those passages to the prompt, with instructions to answer from them.</p></article>
+      <article class="card"><span class="tag">Step 4</span><h4>Generate</h4><p>The LLM writes the answer and can cite its sources so people can check them.</p></article>
+    </div>
+    <h3>Enterprise problems it addresses</h3>
+    <ul class="plain">
+      <li><b>Scattered knowledge</b> – one question can search policies, manuals and support records instead of several manual lookups.</li>
+      <li><b>Outdated answers</b> – updating the index makes new content available without retraining the model.</li>
+      <li><b>Unsupported answers</b> – grounding and citations reduce hallucinations, although answers still need evaluation.</li>
+      <li><b>Sensitive data</b> – permission filters at retrieval keep restricted documents out of the prompt.</li>
+      <li><b>Repetitive support work</b> – grounded answers can feed ticketing, scheduling and self-service workflows.</li>
+    </ul>
+  </section>
+
   <section id="education">
-    <h2><small>05</small> Education &amp; Leadership</h2>
+    <h2><small>06</small> Education &amp; Leadership</h2>
     <div class="cards two">
       <article class="card"><span class="tag">2016</span><h4>B.Tech, Computer Science &amp; Engineering</h4><p>WBUT · DGPA 7.91</p></article>
       <article class="card"><span class="tag">2013</span><h4>Diploma, Computer Science &amp; Technology</h4><p>WBSCTE · 75.8%</p></article>
@@ -273,7 +292,7 @@
   </section>
 
   <section id="contact">
-    <h2><small>06</small> Contact</h2>
+    <h2><small>07</small> Contact</h2>
     <p>Open to Senior Full Stack Engineer and Technical Lead opportunities—full-time or contract, remote across India or Bengaluru hybrid. Let’s talk about what you’re building.</p>
     <div class="cta">
       <a class="btn primary" href="mailto:surajit.sadhukhan@outlook.com">surajit.sadhukhan@outlook.com</a>
