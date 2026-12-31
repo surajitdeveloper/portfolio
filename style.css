@@ -68,6 +68,7 @@ h4{margin:0 0 .3em;font-size:1.05rem}
 .tag{display:inline-block;font-size:.7rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
 .skills{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 32px}
 .skills h4{font-size:.97rem}
+.skills>:last-child:nth-child(odd){grid-column:1/-1}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:.65em 0 0}
 .chips i{font-style:normal;font-size:.78rem;background:var(--chip);border:1px solid var(--line);padding:3px 10px;border-radius:99px}
 .timeline{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
